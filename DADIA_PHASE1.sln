@@ -1,0 +1,66 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Doga.AppHost", "Doga.AppHost\Doga.AppHost.csproj", "{91776B12-2608-4AB8-B884-C8205E75C1DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Doga.ServiceDefaults", "Doga.ServiceDefaults\Doga.ServiceDefaults.csproj", "{CD2161E8-DCBD-18DE-FD8A-68670D550361}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CORE", "CORE\CORE.csproj", "{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Books.APP", "Books.APP\Books.APP.csproj", "{104484D2-C27B-4C0D-9B26-96E511E8A14C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Books.API", "Books.API\Books.API.csproj", "{D92BB9A4-E012-349D-9F98-601F1D78D004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Users.APP", "Users.APP\Users.APP.csproj", "{BE461438-BE0F-E981-2211-D2F88D1401E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Users.API", "Users.API\Users.API.csproj", "{3144838B-072E-8C27-9E4C-D40C0DE23ACB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gateway.API", "Gateway.API\Gateway.API.csproj", "{4F1E9837-C92F-9BB8-E5A0-8D4BCF47834F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91776B12-2608-4AB8-B884-C8205E75C1DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91776B12-2608-4AB8-B884-C8205E75C1DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91776B12-2608-4AB8-B884-C8205E75C1DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91776B12-2608-4AB8-B884-C8205E75C1DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD2161E8-DCBD-18DE-FD8A-68670D550361}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD2161E8-DCBD-18DE-FD8A-68670D550361}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD2161E8-DCBD-18DE-FD8A-68670D550361}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD2161E8-DCBD-18DE-FD8A-68670D550361}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{104484D2-C27B-4C0D-9B26-96E511E8A14C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{104484D2-C27B-4C0D-9B26-96E511E8A14C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{104484D2-C27B-4C0D-9B26-96E511E8A14C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{104484D2-C27B-4C0D-9B26-96E511E8A14C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D92BB9A4-E012-349D-9F98-601F1D78D004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D92BB9A4-E012-349D-9F98-601F1D78D004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D92BB9A4-E012-349D-9F98-601F1D78D004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D92BB9A4-E012-349D-9F98-601F1D78D004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE461438-BE0F-E981-2211-D2F88D1401E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE461438-BE0F-E981-2211-D2F88D1401E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE461438-BE0F-E981-2211-D2F88D1401E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE461438-BE0F-E981-2211-D2F88D1401E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3144838B-072E-8C27-9E4C-D40C0DE23ACB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3144838B-072E-8C27-9E4C-D40C0DE23ACB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3144838B-072E-8C27-9E4C-D40C0DE23ACB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3144838B-072E-8C27-9E4C-D40C0DE23ACB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F1E9837-C92F-9BB8-E5A0-8D4BCF47834F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F1E9837-C92F-9BB8-E5A0-8D4BCF47834F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F1E9837-C92F-9BB8-E5A0-8D4BCF47834F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F1E9837-C92F-9BB8-E5A0-8D4BCF47834F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {86A6FBFA-0334-4422-AFAE-12757931A2A3}
+	EndGlobalSection
+EndGlobal
